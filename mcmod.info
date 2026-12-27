@@ -1,0 +1,10 @@
+[
+  {
+    "modid": "liquidvisuals",
+    "name": "LiquidVisuals",
+    "description": "Visual HUD & Liquid Glass ClickGUI for 1.8.9",
+    "version": "${version}",
+    "mcversion": "${mcversion}",
+    "authorList": ["chimecore62-cmyk"]
+  }
+]
